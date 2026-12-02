@@ -77,15 +77,18 @@ header{position:sticky;top:0;z-index:50;background:#0a0c0acc;backdrop-filter:blu
 .stripe .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:1rem;font-family:"Barlow Condensed";font-weight:800;font-size:1.4rem;text-transform:uppercase;font-style:italic}
 
 /* about */
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.about-grid{display:grid;grid-template-columns:1fr;gap:50px}
+.about-grid .feats{grid-template-columns:repeat(4,1fr)}
 .about-grid p{color:var(--muted);margin-top:1rem}
 .feats{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
 .feat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem}
 .feat h3{font-size:1.3rem;color:var(--neon);margin-bottom:.3rem}
 .feat p{margin:0;font-size:.92rem}
 .about-img{border-radius:18px;overflow:hidden;border:1px solid var(--line);position:relative}
-.about-img img{width:100%;aspect-ratio:9/13;object-fit:cover}
-@media(max-width:860px){.about-grid{grid-template-columns:1fr}.feats{grid-template-columns:1fr}}
+.about-img{box-shadow:0 0 60px #a8ff1a22}
+.about-img img{width:100%;height:auto}
+@media(max-width:960px){.about-grid .feats{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.about-grid .feats{grid-template-columns:1fr}}
 
 /* categories */
 .cats{background:var(--bg2)}
@@ -191,6 +194,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 
 <section id="sobre">
  <div class="wrap about-grid">
+  <div class="about-img reveal"><img src="img/banner.jpg" alt="DCR Auto Peças: qualidade, desempenho e confiança. Peças para caminhões, carretas e automóveis. WhatsApp (48) 9.9937-1742, (48) 9.8864-0351 e (48) 9.9676-1776" loading="lazy" width="1672" height="941"></div>
   <div class="reveal">
    <span class="kicker">Quem somos</span>
    <h2>DCR <span>Peças</span></h2>
@@ -203,7 +207,6 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
     <div class="feat"><h3>Atendimento direto</h3><p>Três números de WhatsApp para você ser atendido rápido.</p></div>
    </div>
   </div>
-  <div class="about-img reveal"><img src="img/reel07.jpg" alt="Escritório da DCR Peças: nosso atendimento sempre em excelência e qualidade desde o pedido até a entrega" loading="lazy"></div>
  </div>
 </section>
 
