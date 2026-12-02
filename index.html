@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DCR Peças | Auto Peças para Caminhões – Pneus, Peças e Acessórios</title>
+<meta name="description" content="DCR Peças: auto peças para caminhões. Pneus, peças novas e usadas e acessórios para Scania, Volvo, Mercedes e carretas. Qualidade, confiança e performance. Peça pelo WhatsApp.">
+<meta property="og:title" content="DCR Peças | Auto Peças para Caminhões">
+<meta property="og:description" content="Pneus, peças novas e usadas e acessórios. Qualidade • Confiança • Performance.">
+<meta property="og:image" content="img/logo.jpg">
+<meta name="theme-color" content="#0a0c0a">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0c0a;--bg2:#121512;--card:#171b17;--line:#262c26;--neon:#a8ff1a;--neon2:#7cd600;--text:#eef2ee;--muted:#9aa39a;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:1.05}
+h2{font-size:clamp(2rem,4.5vw,3rem);font-weight:800}
+h2 span,.neon{color:var(--neon)}
+.kicker{display:inline-block;font-weight:600;font-size:.8rem;letter-spacing:3px;text-transform:uppercase;color:var(--neon);margin-bottom:.6rem}
+section{padding:90px 0}
+.btn{display:inline-flex;align-items:center;gap:.55rem;font-weight:600;padding:.9rem 1.4rem;border-radius:10px;transition:.2s;cursor:pointer;border:0;font-size:1rem}
+.btn-neon{background:var(--neon);color:#0a0c0a}
+.btn-neon:hover{background:#c4ff5c;transform:translateY(-2px);box-shadow:0 8px 30px #a8ff1a55}
+.btn-ghost{border:1.5px solid var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--neon);color:var(--neon)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{filter:brightness(1.1);transform:translateY(-2px)}
+svg.ic{width:20px;height:20px;fill:currentColor;flex:none}
+:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:#0a0c0acc;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:.7rem}
+.brand img{width:46px;height:46px;border-radius:50%;border:2px solid var(--neon)}
+.brand b{font-family:"Barlow Condensed";font-size:1.5rem;font-weight:800;font-style:italic}
+.menu{display:flex;gap:2rem;align-items:center}
+.menu a{font-weight:500;color:var(--muted);transition:.2s}
+.menu a:hover{color:var(--neon)}
+.menu .btn{color:#0a0c0a}
+.burger{display:none;background:none;border:0;color:var(--text);cursor:pointer}
+@media(max-width:860px){
+ .menu{position:fixed;inset:72px 0 auto 0;flex-direction:column;background:var(--bg);padding:1.5rem;gap:1.2rem;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:.3s}
+ .menu.open{transform:none}
+ .burger{display:block}
+}
+
+/* hero */
+.hero{position:relative;padding:0;overflow:hidden;background:#000;min-height:92vh;display:flex}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero-content{position:relative;z-index:1;flex:1;display:flex;align-items:flex-end;background:linear-gradient(180deg,#0a0c0a66 0%,transparent 30%,#0a0c0add 78%,var(--bg))}
+.hero-content .wrap{padding:120px 0 60px}
+/* screen blend removes the logo's black background over the video */
+.hero-logo{width:clamp(140px,18vw,190px);mix-blend-mode:screen;margin-bottom:1rem;opacity:0;animation:logoIn 1.6s cubic-bezier(.2,.8,.2,1) .3s forwards,glow 3s ease-in-out 1.9s infinite}
+@keyframes logoIn{0%{opacity:0;transform:scale(.4) rotate(-12deg);filter:blur(14px) brightness(2.5)}60%{opacity:1;filter:blur(0) brightness(1.6)}100%{opacity:1;transform:none;filter:none}}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 6px #a8ff1a55)}50%{filter:drop-shadow(0 0 18px #a8ff1acc)}}
+.hero-text>*:not(.hero-logo){opacity:0;animation:up .8s ease forwards}
+.hero-text>*:nth-child(2){animation-delay:1.3s}.hero-text>*:nth-child(3){animation-delay:1.45s}.hero-text>*:nth-child(4){animation-delay:1.6s}.hero-text>*:nth-child(5){animation-delay:1.75s}.hero-text>*:nth-child(6){animation-delay:1.9s}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.hero h1{font-size:clamp(2.6rem,7vw,5.4rem);font-weight:800;font-style:italic;max-width:900px}
+.hero p{font-size:1.15rem;color:#cfd6cf;max-width:620px;margin:1rem 0 1.8rem}
+.tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.tags span{border:1px solid #a8ff1a66;color:var(--neon);padding:.3rem .8rem;border-radius:99px;font-size:.85rem;font-weight:600;background:#a8ff1a12}
+.cta-row{display:flex;flex-wrap:wrap;gap:1rem}
+
+/* stripe */
+.stripe{background:var(--neon);color:#0a0c0a;padding:18px 0;overflow:hidden}
+.stripe .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:1rem;font-family:"Barlow Condensed";font-weight:800;font-size:1.4rem;text-transform:uppercase;font-style:italic}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.about-grid p{color:var(--muted);margin-top:1rem}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem}
+.feat h3{font-size:1.3rem;color:var(--neon);margin-bottom:.3rem}
+.feat p{margin:0;font-size:.92rem}
+.about-img{border-radius:18px;overflow:hidden;border:1px solid var(--line);position:relative}
+.about-img img{width:100%;aspect-ratio:9/13;object-fit:cover}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}.feats{grid-template-columns:1fr}}
+
+/* categories */
+.cats{background:var(--bg2)}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.5rem}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.8rem 1.4rem;transition:.25s}
+.cat:hover{border-color:var(--neon);transform:translateY(-4px)}
+.cat .ico{width:54px;height:54px;border-radius:12px;background:#a8ff1a18;display:grid;place-items:center;color:var(--neon);margin-bottom:1rem}
+.cat .ico svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8}
+.cat h3{font-size:1.5rem}
+.cat p{color:var(--muted);font-size:.92rem}
+@media(max-width:900px){.cat-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.cat-grid{grid-template-columns:1fr}}
+
+/* products */
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.filters button{background:var(--card);border:1px solid var(--line);color:var(--muted);padding:.55rem 1.1rem;border-radius:99px;font:600 .9rem Inter;cursor:pointer;transition:.2s}
+.filters button[aria-pressed=true],.filters button:hover{background:var(--neon);color:#0a0c0a;border-color:var(--neon)}
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;margin-top:2.5rem}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.prod:hover{border-color:#a8ff1a88;box-shadow:0 10px 40px #0008}
+.prod .pic{position:relative;aspect-ratio:1;overflow:hidden;background:#000}
+.prod .pic img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.prod:hover .pic img{transform:scale(1.05)}
+.badge{position:absolute;top:12px;left:12px;padding:.3rem .75rem;border-radius:99px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.badge.novo{background:var(--neon);color:#0a0c0a}
+.badge.usado{background:#fff;color:#0a0c0a}
+.prod .info{padding:1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.prod h3{font-size:1.45rem}
+.prod .desc{color:var(--muted);font-size:.9rem}
+.prod .price{font-family:"Barlow Condensed";font-weight:800;font-size:1.9rem;color:var(--neon);margin-top:auto}
+.prod .price small{font-size:.9rem;color:var(--muted);font-family:Inter;font-weight:500;text-transform:none}
+.prod .price.ask{font-size:1.2rem;color:var(--text)}
+.prod .btn{justify-content:center;margin-top:.6rem}
+.prod[hidden]{display:none}
+.note{margin-top:2rem;text-align:center;color:var(--muted)}
+
+/* contact */
+.contact{background:linear-gradient(135deg,#121812,#0a0c0a);border-top:1px solid var(--line)}
+.wa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.5rem}
+.wa-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.6rem;display:flex;flex-direction:column;gap:.8rem;transition:.25s}
+.wa-card:hover{border-color:var(--wa);transform:translateY(-4px)}
+.wa-card .num{font-family:"Barlow Condensed";font-size:2rem;font-weight:800}
+.wa-card .lbl{color:var(--muted);font-size:.9rem}
+.wa-card .btn{justify-content:center}
+.ig-cta{margin-top:2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.6rem}
+@media(max-width:860px){.wa-grid{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;color:#fff;box-shadow:0 8px 30px #25d36677;animation:pulse 2.4s infinite}
+.float-wa svg{width:32px;height:32px;fill:#fff}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #25d36699}70%{box-shadow:0 0 0 16px #25d36600}}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.hero-logo,.hero-text>*{opacity:1!important;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.9L0 24l6.3-1.6A11.8 11.8 0 0 0 23.8 12c0-3.2-1.2-6.1-3.4-8.4z"/></symbol>
+ <symbol id="ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></symbol>
+</svg>
+
+<header>
+ <div class="wrap nav">
+  <a href="#inicio" class="brand"><img src="img/logo.jpg" alt="Logo DCR Auto Peças"><b>DCR <span class="neon">PEÇAS</span></b></a>
+  <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+   <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <nav class="menu" id="menu">
+   <a href="#sobre">Sobre</a>
+   <a href="#categorias">Categorias</a>
+   <a href="#produtos">Produtos</a>
+   <a href="#contato">Contato</a>
+   <a class="btn btn-neon" href="#contato"><svg class="ic"><use href="#wa"/></svg>Fale conosco</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="img/post02.jpg" aria-hidden="true">
+  <source src="video/hero.mp4" type="video/mp4">
+ </video>
+ <div class="hero-content">
+  <div class="wrap hero-text">
+   <img class="hero-logo" src="img/logo.jpg" alt="DCR Auto Peças">
+   <span class="kicker">Auto peças para caminhões</span>
+   <h1>Qualidade em <span class="neon">movimento</span> para o seu caminhão</h1>
+   <p>Pneus, peças novas e usadas e acessórios para Scania, Volvo, Mercedes-Benz e carretas. Atendimento rápido do pedido até a entrega.</p>
+   <div class="tags"><span>Qualidade</span><span>Confiança</span><span>Performance</span></div>
+   <div class="cta-row">
+    <a class="btn btn-neon" href="#produtos">Ver produtos</a>
+    <a class="btn btn-wa" href="https://wa.me/5548999371742?text=Ol%C3%A1%2C%20DCR%20Pe%C3%A7as!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="ic"><use href="#wa"/></svg>Orçamento no WhatsApp</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="stripe"><div class="wrap"><span>⚙ Pneus</span><span>🛠 Peças</span><span>Acessórios</span><span>Novas e usadas</span></div></div>
+
+<section id="sobre">
+ <div class="wrap about-grid">
+  <div class="reveal">
+   <span class="kicker">Quem somos</span>
+   <h2>DCR <span>Peças</span></h2>
+   <p>A DCR Peças é especialista em auto peças para caminhões. Trabalhamos com pneus, peças de reposição novas e usadas originais e acessórios para as principais marcas do mercado, sempre com o compromisso de entregar <strong>qualidade, confiança e performance</strong>.</p>
+   <p>Nosso atendimento é feito com excelência desde o seu pedido até a entrega na sua casa. Precisou de uma peça? Chame a gente no WhatsApp.</p>
+   <div class="feats">
+    <div class="feat"><h3>Peças novas e usadas</h3><p>Opções para cada necessidade e orçamento, incluindo usados originais.</p></div>
+    <div class="feat"><h3>Entrega</h3><p>Do pedido à entrega, com acompanhamento e cuidado em cada etapa.</p></div>
+    <div class="feat"><h3>Grandes marcas</h3><p>Scania, Volvo FH, Mercedes-Benz Axor e linha para carretas.</p></div>
+    <div class="feat"><h3>Atendimento direto</h3><p>Três números de WhatsApp para você ser atendido rápido.</p></div>
+   </div>
+  </div>
+  <div class="about-img reveal"><img src="img/reel07.jpg" alt="Escritório da DCR Peças: nosso atendimento sempre em excelência e qualidade desde o pedido até a entrega" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="cats" id="categorias">
+ <div class="wrap">
+  <span class="kicker">O que você encontra</span>
+  <h2>Nossas <span>categorias</span></h2>
+  <div class="cat-grid">
+   <div class="cat reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21"/></svg></div><h3>Pneus</h3><p>Pneus para caminhões e carretas, como a linha XBRI Eco Plus.</p></div>
+   <div class="cat reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></div><h3>Peças</h3><p>Reposição elétrica, mecânica e de cabine. Novas e usadas originais.</p></div>
+   <div class="cat reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/></svg></div><h3>Climatização</h3><p>Climatizadores de teto e kits de ar-condicionado estacionário.</p></div>
+   <div class="cat reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="13" height="9" rx="1"/><path d="M15 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><h3>Acessórios</h3><p>Itens para carretas e caminhões, como pés de carreta e suportes.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="produtos">
+ <div class="wrap">
+  <div class="head-row">
+   <div><span class="kicker">Vitrine</span><h2>Produtos em <span>destaque</span></h2></div>
+   <div class="filters" role="group" aria-label="Filtrar produtos">
+    <button data-f="todos" aria-pressed="true">Todos</button>
+    <button data-f="novo" aria-pressed="false">Novos</button>
+    <button data-f="usado" aria-pressed="false">Usados</button>
+   </div>
+  </div>
+  <div class="prod-grid" id="grid"></div>
+  <p class="note">Não encontrou o que procura? Temos muito mais em estoque. <a class="neon" href="#contato">Consulte pelo WhatsApp →</a></p>
+ </div>
+</section>
+
+<section class="contact" id="contato">
+ <div class="wrap">
+  <span class="kicker">Atendimento</span>
+  <h2>Fale com a <span>DCR Peças</span></h2>
+  <p style="color:var(--muted);margin-top:.6rem">Escolha um dos nossos números e chame no WhatsApp. Respondemos rápido!</p>
+  <div class="wa-grid">
+   <a class="wa-card" href="https://wa.me/5548999371742?text=Ol%C3%A1%2C%20DCR%20Pe%C3%A7as!%20Vim%20pelo%20site." target="_blank" rel="noopener"><span class="lbl">WhatsApp 1</span><span class="num">(48) 9.9937-1742</span><span class="btn btn-wa"><svg class="ic"><use href="#wa"/></svg>Chamar agora</span></a>
+   <a class="wa-card" href="https://wa.me/5548988640351?text=Ol%C3%A1%2C%20DCR%20Pe%C3%A7as!%20Vim%20pelo%20site." target="_blank" rel="noopener"><span class="lbl">WhatsApp 2</span><span class="num">(48) 9.8864-0351</span><span class="btn btn-wa"><svg class="ic"><use href="#wa"/></svg>Chamar agora</span></a>
+   <a class="wa-card" href="https://wa.me/5548996761776?text=Ol%C3%A1%2C%20DCR%20Pe%C3%A7as!%20Vim%20pelo%20site." target="_blank" rel="noopener"><span class="lbl">WhatsApp 3</span><span class="num">(48) 9.9676-1776</span><span class="btn btn-wa"><svg class="ic"><use href="#wa"/></svg>Chamar agora</span></a>
+  </div>
+  <div class="ig-cta">
+   <div><strong class="cond" style="font-size:1.5rem">Siga no Instagram</strong><br><span style="color:var(--muted)">Novidades, chegada de mercadoria e ofertas: @dcrpecas</span></div>
+   <a class="btn btn-ghost" href="https://www.instagram.com/dcrpecas/" target="_blank" rel="noopener"><svg class="ic"><use href="#ig"/></svg>@dcrpecas</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="brand"><img src="img/logo.jpg" alt="" style="width:36px;height:36px"><span>© <span id="y"></span> DCR Peças · Auto peças para caminhões</span></div>
+  <span>Qualidade • Confiança • Performance</span>
+ </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/5548999371742?text=Ol%C3%A1%2C%20DCR%20Pe%C3%A7as!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+const WA='5548999371742';
+// Produtos extraídos dos posts do Instagram @dcrpecas
+const produtos=[
+ {img:'post04.jpg',nome:'Climatizador de Teto Smartparts Import',desc:'Modelos 0820 (24v) e 0821 (12v), sem luz interna, universal. Externo: 18 × 98 × 70 cm. Painel: 38 × 23,5 cm.',preco:'R$ 3.980,00',cond:'novo'},
+ {img:'post05.jpg',nome:'Pneu XBRI Eco Plus 295/80R22.5',desc:'Pneu XBRI linha Eco Plus para caminhões. Produto novo.',preco:'R$ 1.590,00',obs:'à vista',cond:'novo'},
+ {img:'post06.jpg',nome:'Jogo de Pé de Carreta com Manivela',desc:'Capacidade de 28 toneladas. Aplicação: carretas.',cond:'novo'},
+ {img:'post08.jpg',nome:'Módulo do Farol Volvo FH',desc:'Aplicação: Volvo FH (geração 4).',cond:'novo'},
+ {img:'post11.jpg',nome:'Kit Ar-Condicionado Estacionário Scania NTG',desc:'Kit para cabine Scania NTG “Mosca Branca”. Peças de reposição do kit.',cond:'consulte'},
+ {img:'reel10.jpg',nome:'Suporte Paralama Scania',desc:'Peça usada original Scania.',cond:'usado'},
+ {img:'reel09.jpg',nome:'Peças Mercedes-Benz Axor 2544 6x2',desc:'Mercadoria chegando: peças de desmonte do Axor 2544 6x2. Consulte disponibilidade.',cond:'usado'}
+];
+const icon='<svg class="ic"><use href="#wa"/></svg>';
+document.getElementById('grid').innerHTML=produtos.map(p=>{
+ const msg=encodeURIComponent(`Olá, DCR Peças! Tenho interesse no produto: ${p.nome}. Ainda está disponível?`);
+ const badge=p.cond==='novo'?'<span class="badge novo">Novo</span>':p.cond==='usado'?'<span class="badge usado">Usado</span>':'';
+ const preco=p.preco?`<div class="price">${p.preco} ${p.obs?`<small>${p.obs}</small>`:''}</div>`:'<div class="price ask">Preço sob consulta</div>';
+ return `<article class="prod reveal" data-c="${p.cond}"><div class="pic"><img src="img/${p.img}" alt="${p.nome}" loading="lazy">${badge}</div><div class="info"><h3>${p.nome}</h3><p class="desc">${p.desc}</p>${preco}<a class="btn btn-wa" href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">${icon}Pedir no WhatsApp</a></div></article>`;
+}).join('');
+
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ document.querySelectorAll('.prod').forEach(c=>c.hidden=b.dataset.f!=='todos'&&c.dataset.c!==b.dataset.f);
+});
+
+const burger=document.querySelector('.burger'),menu=document.getElementById('menu');
+burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');burger.setAttribute('aria-expanded',false)});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('y').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
