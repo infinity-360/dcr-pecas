@@ -56,10 +56,11 @@ header{position:sticky;top:0;z-index:50;background:#0a0c0acc;backdrop-filter:blu
 /* hero */
 .hero{position:relative;padding:0;overflow:hidden;background:#000;min-height:92vh;display:flex}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
-.hero-content{position:relative;flex:1;display:flex;align-items:flex-end;background:linear-gradient(180deg,#0a0c0a66 0%,transparent 30%,#0a0c0add 78%,var(--bg))}
+.hero-content{position:relative;flex:1;display:flex;align-items:center;background:linear-gradient(180deg,#0a0c0a66 0%,transparent 30%,#0a0c0add 78%,var(--bg))}
 .hero-content .wrap{padding:120px 0 60px}
-/* screen blend removes the logo's black background over the video */
-.hero-logo{width:clamp(140px,18vw,190px);mix-blend-mode:screen;margin-bottom:1rem;opacity:0;animation:logoIn 1.6s cubic-bezier(.2,.8,.2,1) .3s forwards,glow 3s ease-in-out 1.9s infinite}
+.hero-text{text-align:center;display:flex;flex-direction:column;align-items:center}
+.hero-text .tags,.hero-text .cta-row{justify-content:center}
+.hero-logo{width:clamp(260px,42vw,480px);margin:0 auto 1.6rem;opacity:0;animation:logoIn 1.6s cubic-bezier(.2,.8,.2,1) .3s forwards,glow 3s ease-in-out 1.9s infinite}
 @keyframes logoIn{0%{opacity:0;transform:scale(.4) rotate(-12deg);filter:blur(14px) brightness(2.5)}60%{opacity:1;filter:blur(0) brightness(1.6)}100%{opacity:1;transform:none;filter:none}}
 @keyframes glow{0%,100%{filter:drop-shadow(0 0 6px #a8ff1a55)}50%{filter:drop-shadow(0 0 18px #a8ff1acc)}}
 .hero-text>*:not(.hero-logo){opacity:0;animation:up .8s ease forwards}
@@ -173,7 +174,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
  </video>
  <div class="hero-content">
   <div class="wrap hero-text">
-   <img class="hero-logo" src="img/logo.jpg" alt="DCR Auto Peças">
+   <img class="hero-logo" src="img/logo.png" alt="DCR Auto Peças">
    <span class="kicker">Auto peças para caminhões</span>
    <h1>Qualidade em <span class="neon">movimento</span> para o seu caminhão</h1>
    <p>Pneus, peças novas e usadas e acessórios para Scania, Volvo, Mercedes-Benz e carretas. Atendimento rápido do pedido até a entrega.</p>
